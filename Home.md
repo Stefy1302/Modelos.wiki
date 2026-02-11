@@ -1,6 +1,6 @@
 Welcome to the Modelos wiki!
 
-## Actividades
+# Actividades
 -
 ## UML
-# Harry Potter
+### Harry Potter
